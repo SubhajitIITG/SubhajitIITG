@@ -26,6 +26,13 @@ footprints in low-energy and collider observables, described with effective fiel
 
 ## Research
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/scales-dark.svg">
+  <img alt="Research topics on an energy scale from 1 GeV to 10 TeV: electric dipole moments and flavour observables in the low-energy EFT; electroweak precision, the top quark and the FCC-ee near the electroweak scale; new physics and the dark sector at the scale Λ in SMEFT, connected by renormalisation-group running and matching." src="assets/scales-light.svg" width="100%">
+</picture>
+
+<sub>Where my work sits in energy. Numbers in brackets point to the publications below.</sub>
+
 - **SMEFT and LEFT**: matching, renormalisation-group running, operator mixing and global fits of Wilson coefficients
 - **Top-quark physics**: anomalous *Wtb* couplings, top FCNCs and CP violation in top interactions
 - **Electric dipole moments** as precision probes of CP-violating new physics
@@ -34,8 +41,7 @@ footprints in low-energy and collider observables, described with effective fiel
 
 ## Publications
 
-All seven papers, newest first. Live counts and citations are on
-[INSPIRE-HEP](https://inspirehep.net/authors/2704894).
+Full publication list can be found on [INSPIRE-HEP](https://inspirehep.net/authors/2704894).
 
 **Effective field theory, top quarks and flavour**
 
