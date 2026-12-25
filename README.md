@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://sites.google.com/view/subhajitkala"><img alt="Homepage" src="https://img.shields.io/badge/Homepage-subhajitkala-1f6feb?style=flat-square&logo=googlechrome&logoColor=white"></a>
   <a href="https://inspirehep.net/authors/2704894"><img alt="INSPIRE-HEP" src="https://img.shields.io/badge/INSPIRE--HEP-Subhajit.Kala.1-0b3d91?style=flat-square"></a>
-  <a href="https://inspirehep.net/authors/2704894"><img alt="Papers on INSPIRE" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Finspirehep.net%2Fapi%2Fliterature%3Fq%3Da%2520Subhajit.Kala.1%26size%3D1%26fields%3Dcontrol_number&query=%24.hits.total&label=papers&style=flat-square&color=0b3d91"></a>
+  <a href="https://inspirehep.net/authors/2704894"><img alt="7 papers" src="https://img.shields.io/badge/papers-7-0b3d91?style=flat-square"></a>
   <a href="https://arxiv.org/search/?searchtype=author&query=Kala%2C+Subhajit"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-papers-b31b1b?style=flat-square&logo=arxiv&logoColor=white"></a>
   <a href="https://subhajitiitg.github.io/arxiv_radar/"><img alt="Flavor Radar" src="https://img.shields.io/badge/Flavor%20Radar-live-2a49d6?style=flat-square"></a>
 </p>
@@ -83,7 +83,7 @@ All seven papers, newest first. Live counts and citations are on
 
 ## Education
 
-| | |
+| Degree | Years |
 |---|---|
 | **PhD**, Physics · IIT Guwahati | Jan 2023 – present |
 | **Visiting student** · Ashoka University | Jul – Dec 2022 |
