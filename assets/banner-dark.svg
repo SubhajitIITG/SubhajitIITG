@@ -6,16 +6,4 @@
   <text x="66" y="212" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" fill="#a7b0c0">Indian Institute of Technology Guwahati</text>
   <rect x="66" y="242" width="56" height="4" rx="2" fill="#7ea2ff"/>
   <text x="138" y="250" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#7ea2ff" letter-spacing="0.5">SMEFT · top quark · EDMs · flavour · dark matter EFTs</text>
-  <!-- t to W b through an effective (SMEFT) vertex -->
-  <g stroke="#e6edf3" stroke-width="3" fill="none" stroke-linecap="round">
-    <path d="M790 238 L940 150"/>
-    <path d="M940 150 L1090 62"/>
-    <path d="M940 150 q 9 -11 18 0 q 9 11 18 0 q 9 -11 18 0 q 9 11 18 0 q 9 -11 18 0 q 9 11 18 0 q 9 -11 18 0 q 9 11 18 0 q 9 -11 18 0" transform="rotate(26 940 150)"/>
-  </g>
-  <g fill="#e6edf3"><path d="M858 198 l-17 4 l9 -15 z"/><path d="M1020 103 l-17 4 l9 -15 z"/></g>
-  <circle cx="940" cy="150" r="15" fill="#7ea2ff"/>
-  <path d="M930 140 l20 20 M950 140 l-20 20" stroke="#161b26" stroke-width="3.2" stroke-linecap="round"/>
-  <g font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#e6edf3">
-    <text x="772" y="275">t</text><text x="1098" y="58">b</text><text x="1112" y="252">W</text>
-  </g>
 </svg>
